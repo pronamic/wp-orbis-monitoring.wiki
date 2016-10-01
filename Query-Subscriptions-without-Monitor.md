@@ -8,6 +8,8 @@ FROM
 	orbis_subscription_types AS product
 			ON subscription.type_id = product.id
 WHERE
+	subscription.cancel_date IS NULL
+		AND
 	subscription.name NOT IN (
 		SELECT
 			post_title
