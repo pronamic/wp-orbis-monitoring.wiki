@@ -19,8 +19,10 @@ WHERE
 			post_type = 'orbis_monitor'
 	)
 		AND
-	product.name LIKE '%WordPress onderhoud en support%'
-		OR
-	product.name LIKE '%Hosting%'
+	(
+		product.name LIKE '%WordPress onderhoud en support%'
+			OR
+		product.name LIKE '%Hosting%'
+	)
 ;
 ```
